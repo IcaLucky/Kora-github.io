@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KORA</title>
+    <link rel="stylesheet" href="CSS Página Web KORA.css">
+    <link rel="icon" type="image/icon" href="https://i.postimg.cc/L5zbgY1s/Favicon-1.png">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-area">
+            <img src="https://i.postimg.cc/L5zbgY1s/Favicon-1.png" alt="Logo KORA" class="logo">
+            <h1>KORA <span>INMUEBLES</span></h1>
+        </div>
+    
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Abrir menú">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+        
+    <nav class="navbar" aria-label="Menú principal">
+            <ul class="menu">
+                <li><a href="#">Muebles y Espacio</a></li>
+                <li><a href="#">Organización y Almacenamiento</a></li>
+                <li><a href="#">Puertas y Divisiones</a></li>
+                <li><a href="#">Mantenimiento e Instalación</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    
+    <div class="header-icons">
+      <input type="search" placeholder="Buscar..." aria-label="Buscar en el sitio">
+      <button aria-label="Usuario">
+        <img src="https://i.postimg.cc/d101L76c/Icono-Usuario.png" alt="Icono de usuario" class="user-icon-img">
+    </button>
+    </div>
+  </header>
+
+  <section class="banner" aria-label="Presentación de KORA">
+    <div class="slides">
+      <div class="slide slide1"></div>
+      <div class="slide slide2"></div>
+      <div class="slide slide3"></div>
+    </div>
+    <div class="banner-text">
+      <h1>Bienvenido a KORA</h1>
+      <p>Soluciones para tu hogar y oficina</p>
+    </div>
+  </section>
+
+  <section class="destacados" aria-labelledby="destacados-title">
+    <h2 id="destacados-title">Productos más vendidos</h2>
+    <div class="productos">
+        <article class="producto">
+            <img src="https://i.postimg.cc/SKN87Ps8/Armario-modular-de-madera.png" alt="Armario modular de madera">
+            <h3>Armario Modular</h3>
+            <p>Funcional y elegante para tu espacio.</p>
+            <a href="#" class="btn-detalles">Ver detalles</a>
+        </article>
+        <article class="producto">
+            <img src="https://i.postimg.cc/RZGJFTR0/Estanter-a-met-lica-ajustable.png" alt="Estantería metálica ajustable">
+            <h3>Estantería Ajustable</h3>
+            <p>Ideal para organización eficiente.</p>
+            <a href="#" class="btn-detalles">Ver detalles</a>
+        </article>
+        <article class="producto">
+            <img src="https://i.postimg.cc/v8x19Nf1/Puerta-corrediza-de-vidrio-2.png" alt="Puerta corrediza de vidrio">
+            <h3>Puerta Corrediza</h3>
+            <p>Diseño moderno y práctico.</p>
+            <a href="#" class="btn-detalles">Ver detalles</a>
+        </article>
+        <article class="producto">
+            <img src="https://i.postimg.cc/g2fF3C4t/Mueble-de-almacenamiento-blanco.png" alt="Mueble de almacenamiento blanco">
+            <h3>Mueble Almacenamiento</h3>
+            <p>Perfecto para cualquier ambiente.</p>
+            <a href="#" class="btn-detalles">Ver detalles</a>
+        </article>
+    </div>
+  </section>
+
+  <section class="testimonios" aria-labelledby="testimonios-title">
+    <h2 id="testimonios-title">Testimonios</h2>
+    <div class="testimonios-list">
+        <blockquote>"Excelente calidad y servicio." – Ana G.</blockquote>
+        <blockquote>"Mis muebles llegaron rápido y en perfecto estado." – Carlos M.</blockquote>
+        <blockquote>"Diseños modernos, justo lo que buscaba." – Luisa R.</blockquote>
+        <blockquote>"Muy buena atención al cliente." – Pedro S.</blockquote>
+        <blockquote>"Sin duda volveré a comprar." – Daniela P.</blockquote>
+    </div>
+  </section>
+
+  <section class="contacto" aria-labelledby="contacto-title">
+    <h2 id="contacto-title">Contáctanos</h2>
+    <form aria-label="Formulario de contacto">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+        
+        <label for="email">Correo:</label>
+        <input type="email" id="email" required>
+        
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" rows="4" required></textarea>
+        
+        <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 KORA. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
